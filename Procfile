@@ -1,1 +1,1 @@
-web: npm install && npm run build && npx vite preview --host 0.0.0.0 --port 3000
+web: npm install && npm run build && npx serve dist -l 3000
